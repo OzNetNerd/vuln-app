@@ -19,7 +19,7 @@ resource "aws_s3_bucket" "app_bucket" {
   bucket = "my-vulnerable-app-bucket"
   
   # Vulnerability: ACL allows public read
-  acl = "public-read"
+  acl = "private"
 }
 
 resource "aws_s3_bucket_public_access_block" "app_bucket" {
